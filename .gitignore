@@ -53,3 +53,12 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# Visual Studio
+/.vs
+/TBJ2026_BASE_ASSETS
+/include
+/lib
+Debug/
+libresprite/
+DangerousPrototypes.vcxproj.*
