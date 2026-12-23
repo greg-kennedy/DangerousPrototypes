@@ -38,7 +38,7 @@ void Sprite::render(SDL_Renderer* renderer, int frame, float x, float y, bool fl
     //Set texture position
     const float tileSize = static_cast<float>(mTexture->w);
     SDL_FRect srcRect{ 0, frame * tileSize, tileSize, tileSize };
-    SDL_FRect dstRect{ x, y, tileSize, tileSize };
+    SDL_FRect dstRect{ x - tileSize / 2, y - tileSize / 2, tileSize, tileSize };
 
     //Render texture
     SDL_RenderTextureRotated(renderer, mTexture, &srcRect, &dstRect, 0, nullptr, flip ? SDL_FLIP_HORIZONTAL : SDL_FLIP_NONE);
